@@ -1,6 +1,8 @@
 package org.designPattern.Creational.Singleton;
 
-public class LazySingleton {
+import java.io.Serializable;
+
+public class LazySingleton implements Serializable {
 
     /*
          Lazy Initialization
@@ -10,7 +12,12 @@ public class LazySingleton {
 
     private static LazySingleton instance;
 
-    private LazySingleton(){}
+    private LazySingleton(){
+//        if (instance==null){
+//            throw new RuntimeException("you are trying to break singleton");
+//        }
+
+    }
 
     public static LazySingleton getSingletonObj(){
         if (instance==null){
